@@ -116,10 +116,11 @@ Fill in the actual names and work completed. Every member should make meaningful
 
 | Member | Suggested responsibility | Actual contribution / commit |
 |---|---|---|
-| Member 1: __________ | Graph and location data | __________ |
-| Member 2: __________ | BFS and DFS implementation | __________ |
-| Member 3: __________ | Console input, output, and validation | __________ |
-| Member 4: __________ | Testing, README, and integration | __________ |
+| Member 1: Mykel Angelo Nacis | Graph and location data | Created a graph structure and added local data |
+| Member 2: Jonel Aquino | BFS and DFS implementation | implemented BFS and DFS algorithms |
+| Member 3: Angel Prago | Console input, output, and validation | Developed console input, output validation|
+| Member 4: Maddex Lagrimas | Testing, README, and integration | Conducted testing and debugging |
+| Member 5: Louie jay Gudgad | Redmi Documentation and Integration | Prepapred README documentation and integrated files |
 
 ### 12. Submission Checklist
 - [ ] `main.py` included
@@ -130,5 +131,5 @@ Fill in the actual names and work completed. Every member should make meaningful
 - [ ] DFS demonstration recorded
 - [ ] No-route test explained or demonstrated
 - [ ] Team contribution table completed with real work
-- [ ] All four members made meaningful GitHub commits
+- [ ] All five members made meaningful GitHub commits
 - [ ] GitHub repository link submitted through the class submission method
